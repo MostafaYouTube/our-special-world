@@ -720,16 +720,16 @@ html.has-3d .jr-hint.is-gone { opacity: 0; }
   html.has-3d .jr-html > [data-ov] { align-self: end; max-height: 56vh; max-height: 56svh; }
   html.has-3d .jr-cards > .jr-card {
     width: auto;
-    max-width: min(100%, calc((56vh - 84px) * .8));
-    max-width: min(100%, calc((56svh - 84px) * .8));
+    max-width: min(100%, max(200px, calc((47vh - 84px) * .8)));
+    max-width: min(100%, max(200px, calc((47svh - 84px) * .8)));
     margin-inline: auto;
     max-height: none;
     border-radius: 20px;
   }
   html.has-3d .jr-card .shot__frame { aspect-ratio: 4 / 5; border-radius: 19px 19px 0 0; }
-  html.has-3d .jr-card__body { padding: .7rem .95rem .85rem; gap: .15rem; }
-  html.has-3d .jr-card__eyebrow { font-size: .68rem; }
-  html.has-3d .jr-card__title { font-size: 1rem; line-height: 1.6; }
+  html.has-3d .jr-card__body { padding: .6rem .9rem .7rem; gap: .1rem; }
+  html.has-3d .jr-card__eyebrow { font-size: .66rem; }
+  html.has-3d .jr-card__title { font-size: .95rem; line-height: 1.55; }
   html.has-3d .jr-card__hint { display: none; }
   html.has-3d .journey .jr-html > [data-ov]:not(.jr-card) {
     top: auto;
