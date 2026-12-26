@@ -64,7 +64,16 @@
       <span class="gate__orb gate__orb--2"></span>
       <span class="gate__orb gate__orb--3"></span>
       <div class="gate__halo">
-        <svg viewBox="0 0 24 24"><use href="#i-heart"></use></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="gateHeartFill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FFA3BD"/>
+              <stop offset=".5" stop-color="#F0658F"/>
+              <stop offset="1" stop-color="#B8305A"/>
+            </linearGradient>
+          </defs>
+          <path d="M12 20.8C5.4 16.3 2.2 12.6 2.2 8.5c0-2.9 2.2-5.1 5-5.1 1.9 0 3.6 1 4.8 2.8 1.2-1.8 2.9-2.8 4.8-2.8 2.8 0 5 2.2 5 5.1 0 4.1-3.2 7.8-9.8 12.3z" fill="url(#gateHeartFill)"/>
+        </svg>
       </div>
     </div>
 

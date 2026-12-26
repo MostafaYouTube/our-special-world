@@ -76,23 +76,50 @@
 .gate__halo {
   position: absolute;
   left: 50%;
-  top: 50%;
-  width: min(96vmin, 860px);
-  color: rgba(240, 101, 143, .085);
+  top: 46%;
+  width: min(104vw, 780px);
+  opacity: .9;
   transform: translate(-50%, -50%) rotate(-8deg);
-  animation: haloBeat 4.2s ease-in-out infinite;
+  animation: gateHeartBeat 3.2s ease-in-out infinite;
   will-change: transform;
+}
+/* هالة وردية بتزيد وتقل مع نبضة القلب */
+.gate__halo::before {
+  content: "";
+  position: absolute;
+  inset: 8% 12% 12%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255, 130, 168, .5), rgba(240, 101, 143, .22) 55%, rgba(240, 101, 143, 0) 100%);
+  filter: blur(28px);
+  animation: gateHeartGlow 3.2s ease-in-out infinite;
+  will-change: opacity;
 }
 .gate__halo svg {
   display: block;
   width: 100%;
   height: auto;
-  fill: currentColor;
+  overflow: visible;
+  filter: drop-shadow(0 0 22px rgba(255, 140, 175, .8)) drop-shadow(0 0 80px rgba(240, 101, 143, .55));
+}
+@media (min-width: 900px) {
+  .gate__halo { top: 48%; width: min(90vw, 740px); }
+}
+@keyframes gateHeartGlow {
+  0%, 28%, 56%, 100% { opacity: .55; }
+  14% { opacity: 1; }
+  42% { opacity: .8; }
 }
 
 @keyframes orbFloat {
   0% { transform: translate3d(0, 0, 0) scale(1); }
   100% { transform: translate3d(4vmax, -3vmax, 0) scale(1.08); }
+}
+/* نبضة القلب في البوابة: نبضتين متتاليتين وبعدها راحة — عشان النبض يبان بوضوح على التليفون */
+@keyframes gateHeartBeat {
+  0%, 28%, 56%, 100% { transform: translate(-50%, -50%) rotate(-8deg) scale(1); }
+  14% { transform: translate(-50%, -50%) rotate(-8deg) scale(1.065); }
+  42% { transform: translate(-50%, -50%) rotate(-8deg) scale(1.035); }
 }
 @keyframes haloBeat {
   0%, 30%, 60%, 100% { transform: translate(-50%, -50%) rotate(-8deg) scale(1); }
@@ -110,14 +137,14 @@
   padding: clamp(1.7rem, 5vw, 2.6rem) clamp(1.25rem, 4.5vw, 2.4rem) clamp(1.4rem, 4vw, 1.9rem);
   text-align: center;
   border-radius: 34px;
-  border: 1px solid rgba(235, 207, 149, .28);
-  background: linear-gradient(165deg, rgba(74, 14, 36, .74) 0%, rgba(34, 6, 15, .84) 100%);
+  border: 1px solid rgba(235, 207, 149, .32);
+  background: linear-gradient(165deg, rgba(58, 10, 30, .34) 0%, rgba(22, 4, 12, .5) 100%);
   box-shadow:
     0 50px 110px -40px rgba(0, 0, 0, .85),
-    0 0 90px -30px rgba(240, 101, 143, .55),
-    inset 0 1px 0 rgba(255, 255, 255, .12);
-  -webkit-backdrop-filter: blur(22px) saturate(140%);
-  backdrop-filter: blur(22px) saturate(140%);
+    0 0 90px -30px rgba(240, 101, 143, .5),
+    inset 0 1px 0 rgba(255, 255, 255, .14);
+  -webkit-backdrop-filter: blur(2px) saturate(125%);
+  backdrop-filter: blur(2px) saturate(125%);
 }
 .gate__card::before {
   /* حافة ذهبية بتلمع */
@@ -214,6 +241,18 @@
   font-size: 1.02rem;
   color: rgba(255, 228, 233, .78);
   margin-top: .1rem;
+}
+/* ظل خفيف ورا النص عشان يفضل مقروء والقلب النابض باين وراه */
+.gate__card .gate__greet,
+.gate__card .gate__title,
+.gate__card .gate__sub {
+  text-shadow: 0 1px 2px rgba(18, 3, 10, .85), 0 2px 14px rgba(18, 3, 10, .7);
+}
+.gate__card .gate__script {
+  text-shadow: 0 1px 2px rgba(18, 3, 10, .6), 0 2px 24px rgba(240, 101, 143, .55);
+}
+.gate__card .gate__hint-btn {
+  text-shadow: 0 1px 8px rgba(18, 3, 10, .8);
 }
 
 /* الفورم */
