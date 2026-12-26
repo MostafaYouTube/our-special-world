@@ -1,0 +1,12 @@
+# مسارات ومحتوى محلي — مش جزء من الموقع
+.claude/
+_research/
+tools/
+
+# ملفات النظام
+Thumbs.db
+Desktop.ini
+*.log
+
+# الملفات المدمجة للـ file:// (تتولّد بـ tools/build-inline-assets.mjs)
+# js/inline-assets.js

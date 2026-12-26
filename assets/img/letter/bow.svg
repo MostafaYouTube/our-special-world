@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 176" fill="none">
+  <defs>
+    <linearGradient id="lp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF3F0"/>
+      <stop offset=".36" stop-color="#F4C9C9"/>
+      <stop offset=".72" stop-color="#E1A0A5"/>
+      <stop offset="1" stop-color="#C57A84"/>
+    </linearGradient>
+    <linearGradient id="lp2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0BFBE"/>
+      <stop offset=".5" stop-color="#D8929A"/>
+      <stop offset="1" stop-color="#B0616E"/>
+    </linearGradient>
+    <linearGradient id="kn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE9E5"/>
+      <stop offset=".5" stop-color="#EBA7AB"/>
+      <stop offset="1" stop-color="#C06C79"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ذيلين الشريط -->
+  <path d="M112 94 C 100 116 82 138 56 158 L 80 164 L 92 148 L 112 156 C 118 132 122 112 124 98 Z" fill="url(#lp2)"/>
+  <path d="M128 94 C 140 116 158 138 184 158 L 160 164 L 148 148 L 128 156 C 122 132 118 112 116 98 Z" fill="url(#lp2)"/>
+  <path d="M118 100 C 110 118 94 136 74 150" stroke="#FFF4F0" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+  <path d="M122 100 C 130 118 146 136 166 150" stroke="#FFF4F0" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+  <path d="M110 106 C 104 120 94 132 82 142" stroke="#9C4E5C" stroke-width="1.4" stroke-linecap="round" opacity=".4"/>
+  <path d="M130 106 C 136 120 146 132 158 142" stroke="#9C4E5C" stroke-width="1.4" stroke-linecap="round" opacity=".4"/>
+
+  <!-- العقدة اليسرى -->
+  <path d="M120 78 C 104 42 56 10 28 26 C 4 40 8 84 30 100 C 52 116 92 106 120 90 Z" fill="url(#lp)"/>
+  <path d="M114 80 C 96 64 68 50 44 52 C 62 64 86 76 112 86 Z" fill="#C9808A" opacity=".45"/>
+  <path d="M34 38 C 52 24 82 30 104 54" stroke="#FFF8F5" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+
+  <!-- العقدة اليمنى -->
+  <path d="M120 78 C 136 42 184 10 212 26 C 236 40 232 84 210 100 C 188 116 148 106 120 90 Z" fill="url(#lp)"/>
+  <path d="M126 80 C 144 64 172 50 196 52 C 178 64 154 76 128 86 Z" fill="#C9808A" opacity=".45"/>
+  <path d="M206 38 C 188 24 158 30 136 54" stroke="#FFF8F5" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+
+  <!-- العقدة في النص -->
+  <path d="M103 60 C 112 52 128 52 137 60 C 144 72 142 90 131 98 C 122 104 114 104 108 98 C 97 90 96 72 103 60 Z" fill="url(#kn)"/>
+  <path d="M110 66 C 116 60 124 60 130 66" stroke="#FFF8F5" stroke-width="2.4" stroke-linecap="round" opacity=".75"/>
+  <path d="M108 92 C 114 97 122 97 128 92" stroke="#9C4E5C" stroke-width="2" stroke-linecap="round" opacity=".35"/>
+</svg>
